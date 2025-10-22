@@ -1,0 +1,11 @@
+name: CI
+
+on: [push]
+
+jobs:
+  say_hello:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: "Print Hello Message !"
+        run: echo "Hello Rajeev! Github Actions is running!"
